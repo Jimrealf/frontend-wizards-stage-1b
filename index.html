@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jim Haastrup</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="page" data-testid="test-page">
+      <article class="profile-card" data-testid="test-profile-card">
+        <div class="profile-top" data-testid="test-profile-top">
+          <figure class="avatar-figure" data-testid="test-avatar-figure">
+            <img
+              src="/avatar.png"
+              alt="Photo of Jim Haastrup"
+              class="avatar"
+              data-testid="test-user-avatar"
+            />
+          </figure>
+
+          <div class="profile-info" data-testid="test-profile-info">
+            <h2 class="profile-name" data-testid="test-user-name">Jim Haastrup</h2>
+            <p class="profile-bio" data-testid="test-user-bio">
+              Technical project manager building health tech products. Based in Lagos, Nigeria. Currently learning backend engineering with Node.js and TypeScript.
+            </p>
+            <time
+              class="epoch-time"
+              data-testid="test-user-time"
+              aria-live="polite"
+            ></time>
+          </div>
+        </div>
+
+        <nav class="social-links" data-testid="test-user-social-links">
+          <a
+            href="https://github.com/Jimrealf/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            data-testid="test-user-social-github"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jim-haastrup/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            data-testid="test-user-social-linkedin"
+          >
+            LinkedIn
+          </a>
+        </nav>
+
+        <div class="lists" data-testid="test-lists">
+          <section class="list-section" data-testid="test-hobbies-section">
+            <h3 class="list-heading" data-testid="test-hobbies-heading">Hobbies</h3>
+            <ul class="list" data-testid="test-user-hobbies">
+              <li data-testid="test-hobby-reading">Reading</li>
+              <li data-testid="test-hobby-cartoons">Cartoons</li>
+              <li data-testid="test-hobby-football-manager">Playing Football Manager</li>
+              <li data-testid="test-hobby-coding">Coding fun side projects</li>
+            </ul>
+          </section>
+
+          <section class="list-section" data-testid="test-dislikes-section">
+            <h3 class="list-heading" data-testid="test-dislikes-heading">Dislikes</h3>
+            <ul class="list" data-testid="test-user-dislikes">
+              <li data-testid="test-dislike-romcoms">Romcoms</li>
+              <li data-testid="test-dislike-parties">Parties</li>
+              <li data-testid="test-dislike-people">People</li>
+            </ul>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
