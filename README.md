@@ -2,7 +2,7 @@
 
 A responsive profile card component built with semantic HTML, CSS, and vanilla TypeScript.
 
-Live URL: _(to be added after deploy)_
+Live URL: https://frontend-wizards-stage-1b.vercel.app/
 
 ## What it does
 
